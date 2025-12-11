@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WaveSimGPU.vcxproj" Id="3e69c6f4-5677-4c5c-8813-2242b58b2fd3" />
+</Solution>
